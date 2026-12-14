@@ -1,0 +1,27 @@
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+
+# Generated pipeline output (sample copies live in sample_data/)
+data/*
+!data/.gitkeep
+
+# Airflow runtime files (if AIRFLOW_HOME is ever placed inside the project)
+airflow.db
+airflow.cfg
+airflow-webserver.pid
+simple_auth_manager_passwords.json.generated
+logs/
+
+# Kafka download (if you unpack it inside the project)
+kafka_2.13-*/
+*.tgz
+
+# Secrets / editor / OS files
+.env
+.vscode/
+.idea/
+.DS_Store
