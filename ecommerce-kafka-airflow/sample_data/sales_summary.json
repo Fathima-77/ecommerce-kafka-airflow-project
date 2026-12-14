@@ -1,0 +1,24 @@
+{
+  "generated_at": "2026-12-14T04:11:45+00:00",
+  "total_orders_received": 20,
+  "valid_orders": 15,
+  "invalid_orders_removed": 5,
+  "total_items_sold": 31,
+  "total_revenue": 288300.0,
+  "average_order_value": 19220.0,
+  "revenue_by_product": {
+    "Laptop": 110000.0,
+    "Monitor": 84000.0,
+    "Smartphone": 80000.0,
+    "Headphones": 6000.0,
+    "Mouse": 5500.0,
+    "Keyboard": 1600.0,
+    "Backpack": 1200.0
+  },
+  "orders_by_payment_method": {
+    "Cash on Delivery": 2,
+    "Credit Card": 1,
+    "Debit Card": 5,
+    "UPI": 7
+  }
+}

@@ -1,0 +1,5 @@
+{"reason": "quantity must be a whole number greater than 0", "order": {"order_id": "ORD0004", "customer_id": "C004", "product": "Mouse", "quantity": -2, "price": 500.0, "payment_method": "UPI", "order_time": "2026-12-14T04:15:05+00:00"}}
+{"reason": "missing customer_id", "order": {"order_id": "ORD0008", "customer_id": "", "product": "Backpack", "quantity": 1, "price": 1200.0, "payment_method": "Cash on Delivery", "order_time": "2026-12-14T04:19:05+00:00"}}
+{"reason": "price must be a number greater than 0", "order": {"order_id": "ORD0012", "customer_id": "C003", "product": "Mouse", "quantity": 1, "price": 0, "payment_method": "Cash on Delivery", "order_time": "2026-12-14T04:23:05+00:00"}}
+{"reason": "missing product", "order": {"order_id": "ORD0016", "customer_id": "C006", "product": null, "quantity": 1, "price": 55000.0, "payment_method": "Debit Card", "order_time": "2026-12-14T04:27:05+00:00"}}
+{"reason": "duplicate order_id", "order": {"order_id": "ORD0003", "customer_id": "C003", "product": "Smartphone", "quantity": 2, "price": 20000.0, "payment_method": "Credit Card", "order_time": "2026-12-14T04:30:05+00:00"}}

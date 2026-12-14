@@ -1,0 +1,15 @@
+{"order_id": "ORD0001", "customer_id": "C001", "product": "Monitor", "quantity": 1, "price": 12000.0, "total_amount": 12000.0, "payment_method": "Debit Card", "order_time": "2026-12-14T04:12:05+00:00"}
+{"order_id": "ORD0002", "customer_id": "C002", "product": "Smartphone", "quantity": 1, "price": 20000.0, "total_amount": 20000.0, "payment_method": "UPI", "order_time": "2026-12-14T04:13:05+00:00"}
+{"order_id": "ORD0003", "customer_id": "C006", "product": "Monitor", "quantity": 3, "price": 12000.0, "total_amount": 36000.0, "payment_method": "UPI", "order_time": "2026-12-14T04:14:05+00:00"}
+{"order_id": "ORD0005", "customer_id": "C002", "product": "Laptop", "quantity": 1, "price": 55000.0, "total_amount": 55000.0, "payment_method": "UPI", "order_time": "2026-12-14T04:16:05+00:00"}
+{"order_id": "ORD0006", "customer_id": "C002", "product": "Mouse", "quantity": 3, "price": 500.0, "total_amount": 1500.0, "payment_method": "Cash on Delivery", "order_time": "2026-12-14T04:17:05+00:00"}
+{"order_id": "ORD0007", "customer_id": "C004", "product": "Smartphone", "quantity": 3, "price": 20000.0, "total_amount": 60000.0, "payment_method": "Debit Card", "order_time": "2026-12-14T04:18:05+00:00"}
+{"order_id": "ORD0009", "customer_id": "C003", "product": "Headphones", "quantity": 1, "price": 1500.0, "total_amount": 1500.0, "payment_method": "Credit Card", "order_time": "2026-12-14T04:20:05+00:00"}
+{"order_id": "ORD0010", "customer_id": "C003", "product": "Backpack", "quantity": 1, "price": 1200.0, "total_amount": 1200.0, "payment_method": "UPI", "order_time": "2026-12-14T04:21:05+00:00"}
+{"order_id": "ORD0011", "customer_id": "C001", "product": "Keyboard", "quantity": 2, "price": 800.0, "total_amount": 1600.0, "payment_method": "Debit Card", "order_time": "2026-12-14T04:22:05+00:00"}
+{"order_id": "ORD0013", "customer_id": "C001", "product": "Mouse", "quantity": 2, "price": 500.0, "total_amount": 1000.0, "payment_method": "UPI", "order_time": "2026-12-14T04:24:05+00:00"}
+{"order_id": "ORD0014", "customer_id": "C003", "product": "Mouse", "quantity": 3, "price": 500.0, "total_amount": 1500.0, "payment_method": "Debit Card", "order_time": "2026-12-14T04:25:05+00:00"}
+{"order_id": "ORD0015", "customer_id": "C002", "product": "Mouse", "quantity": 3, "price": 500.0, "total_amount": 1500.0, "payment_method": "UPI", "order_time": "2026-12-14T04:26:05+00:00"}
+{"order_id": "ORD0017", "customer_id": "C002", "product": "Laptop", "quantity": 1, "price": 55000.0, "total_amount": 55000.0, "payment_method": "Cash on Delivery", "order_time": "2026-12-14T04:28:05+00:00"}
+{"order_id": "ORD0018", "customer_id": "C004", "product": "Headphones", "quantity": 3, "price": 1500.0, "total_amount": 4500.0, "payment_method": "Debit Card", "order_time": "2026-12-14T04:29:05+00:00"}
+{"order_id": "ORD0020", "customer_id": "C003", "product": "Monitor", "quantity": 3, "price": 12000.0, "total_amount": 36000.0, "payment_method": "UPI", "order_time": "2026-12-14T04:31:05+00:00"}
